@@ -71,3 +71,7 @@ _figura 12_
 REFERENCIAS
 [1] Marcelo, “¿Qué es STP y Para que Sirve STP?”, CCNA Desde Cero, 01-abr-2019. [En línea]. Disponible en:[ https://ccnadesdecero.com/curso/stp/](https://ccnadesdecero.com/curso/stp/)
 [2] “5.1.1.3 Routing entre VLAN con router-on-a-stick”, Sapalomera.cat. [En línea]. Disponible en:[ https://www.sapalomera.cat/moodlecf/RS/2/course/module5/5.1.1.3/5.1.1.3.html](https://www.sapalomera.cat/moodlecf/RS/2/course/module5/5.1.1.3/5.1.1.3.html)
+
+
+### Video 
+https://www.youtube.com/watch?v=sA95R89l3Ns&feature=youtu.be
