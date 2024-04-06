@@ -22,28 +22,52 @@ Ej: PC1 (VLAN 30) y PC2 (VLAN 15)
 ### anexos
 ![image](https://github.com/Simon-Montoya/Router-on-stick-network---with-Vlans/assets/159563090/201d0d2d-6e7f-4c07-9ecc-24dd05c69359)
 _figura1_
+
+
 ![image](https://github.com/Simon-Montoya/Router-on-stick-network---with-Vlans/assets/159563090/eceafc62-a3ca-4c5e-8e4b-099cabd708dd)
 _figura 2_
+
+
 ![image](https://github.com/Simon-Montoya/Router-on-stick-network---with-Vlans/assets/159563090/73e70901-6299-4d40-8dcc-0cdfafaadbb3)
 _figura 3_
+
+
 ![image](https://github.com/Simon-Montoya/Router-on-stick-network---with-Vlans/assets/159563090/8e1dbdec-369d-4c4d-bceb-b3bd7eee10d4)
-_figura5_
+_figura4_
+
+
 ![image](https://github.com/Simon-Montoya/Router-on-stick-network---with-Vlans/assets/159563090/56f09823-542e-470b-a2e2-44cdbf89b223)
-_figura 6_
+_figura 5_
+
+
 ![image](https://github.com/Simon-Montoya/Router-on-stick-network---with-Vlans/assets/159563090/cfdb03ab-6853-4956-8016-60c0359993e8)
-_figura7_
+_figura6_
+
+
 ![image](https://github.com/Simon-Montoya/Router-on-stick-network---with-Vlans/assets/159563090/2a3db4c5-4692-48db-b502-674d29758ae1)
 _figura7_
+
+
 ![image](https://github.com/Simon-Montoya/Router-on-stick-network---with-Vlans/assets/159563090/836280fe-cc11-48a6-841a-551829060bd4)
 _figura 8_
+
+
 ![image](https://github.com/Simon-Montoya/Router-on-stick-network---with-Vlans/assets/159563090/4e224926-9e03-4ceb-9ee4-0c5e13eb37c4)
 _figura 9_
+
+
 ![image](https://github.com/Simon-Montoya/Router-on-stick-network---with-Vlans/assets/159563090/12c7f650-1d98-4fe0-b7a2-e0eb5b049600)
 _figura 10_
+
+
 ![image](https://github.com/Simon-Montoya/Router-on-stick-network---with-Vlans/assets/159563090/3df69479-50c9-4b6d-ab0a-d30f59d660ed)
 _figura 11_
+
+
 ![image](https://github.com/Simon-Montoya/Router-on-stick-network---with-Vlans/assets/159563090/a604de0e-fd1b-4030-a0f0-ce5a3b6b9c18)
 _figura 12_
+
+
 REFERENCIAS
 [1] Marcelo, “¿Qué es STP y Para que Sirve STP?”, CCNA Desde Cero, 01-abr-2019. [En línea]. Disponible en:[ https://ccnadesdecero.com/curso/stp/](https://ccnadesdecero.com/curso/stp/)
 [2] “5.1.1.3 Routing entre VLAN con router-on-a-stick”, Sapalomera.cat. [En línea]. Disponible en:[ https://www.sapalomera.cat/moodlecf/RS/2/course/module5/5.1.1.3/5.1.1.3.html](https://www.sapalomera.cat/moodlecf/RS/2/course/module5/5.1.1.3/5.1.1.3.html)
