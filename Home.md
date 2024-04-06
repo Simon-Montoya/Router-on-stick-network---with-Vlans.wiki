@@ -1,3 +1,5 @@
+# Lab Redes 2 topologia router on a stick con uso de vlans 
+
 
 ### Protocolo y Tipología:
 ·   	Para realizar el montaje, se usó un Router Cisco 2811, tres Switch Cisco Seria 2960 y seis PCs. Todo se unió por medio de una Protocolo STP, es decir Spanning Tree Protocol, que se define según Marcelo en CCNA Desde Cero cómo un protocolo que “permite a las redes LAN Ethernet tener enlaces redundantes en una LAN mientras soluciona los problemas conocidos cuando se agregan enlaces extras” [1], dentro de lo cual se usa una tipología Router on Stick, definidito como “un tipo de configuración de router en la cual una única interfaz física enruta el tráfico entre varias VLAN en una red. Como puede verse en la ilustración, el router está conectado al switch S1 mediante una única conexión de red física (un enlace troncal).” [2] Cableado que se puede observar en la Figura 1, 2 y 3.
